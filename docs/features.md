@@ -23,6 +23,7 @@ What The CineInks can do. For setup, go back to the [README](../README.md).
 ## Browsing
 
 - An archive, category pages and a reviews page, with nine posts per page
+- Reviews can be filtered by Movies, Series, Anime or KDrama, and sorted by newest, highest score or lowest score. Posts without a score go last when sorting by score
 - Clean page addresses, such as `/archive/2`, `/category/series/2` and `/reviews/2`
 - The current category stays underlined in the navigation, including on later pages
 
@@ -60,6 +61,8 @@ The [stats page](https://cineinks.vercel.app/stats) shows:
 ## Publishing
 
 - Posts are Markdown files
+- Posts can be scheduled with a future date, or held back as drafts
+- A missing or unreadable date is reported in the build or server log
 - [Decap CMS](https://decapcms.org) edits those same files, with GitHub login
 - The login flow checks a `state` value and restricts the sign-in message to my site's origin
 

@@ -54,6 +54,8 @@ type PostListingProps = {
   pageNumber: number;
   basePath: string;
   emptyMessage: string;
+  // Optional controls shown under the post count
+  toolbar?: ReactNode;
 };
 
 export default function PostListing({
@@ -63,6 +65,7 @@ export default function PostListing({
   pageNumber,
   basePath,
   emptyMessage,
+  toolbar,
 }: PostListingProps) {
   const totalPages = getTotalPages(posts.length);
 
@@ -78,6 +81,7 @@ export default function PostListing({
           {posts.length} {posts.length === 1 ? "post" : "posts"}
           {totalPages > 1 && ` · Page ${pageNumber} of ${totalPages}`}
         </p>
+        {toolbar}
       </ListingHeader>
 
       <section className="bg-page py-6 md:py-10">

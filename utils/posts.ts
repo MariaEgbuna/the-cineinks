@@ -19,6 +19,7 @@ export type Post = {
   excerpt: string;
   coverImage: string;
   featured?: boolean;
+  draft: boolean;
   // Banner info, all optional. Empty string when not filled in.
   year: string;
   length: string;
@@ -88,12 +89,27 @@ function cleanGenres(value: unknown): string {
   return cleanString(value);
 }
 
-// A post is live once its date and time have arrived. Future posts stay
-// hidden on the live site, but still show while you run "npm run dev".
-// A missing or unreadable date counts as not live.
+// A post is live once its date and time have arrived, unless it is a draft.
+// Drafts and future posts stay hidden on the live site, but still show while
+// you run "npm run dev". A missing or unreadable date counts as not live.
 function isPublished(post: Post): boolean {
   if (process.env.NODE_ENV === "development") return true;
+  if (post.draft) return false;
   return new Date(post.date).getTime() <= Date.now();
+}
+
+// Remembers which files have been reported, so the log isn't flooded
+const warnedFiles = new Set<string>();
+
+// A bad date hides a post, so say which file needs fixing. Drafts are
+// skipped because they are hidden on purpose.
+function warnIfBadDate(post: Post, filename: string): void {
+  if (post.draft || !Number.isNaN(new Date(post.date).getTime())) return;
+  if (warnedFiles.has(filename)) return;
+  warnedFiles.add(filename);
+  console.warn(
+    `[posts] content/posts/${filename} has a missing or unreadable date. It is hidden on the live site.`
+  );
 }
 
 export function getAllPosts(): Post[] {
@@ -108,7 +124,7 @@ export function getAllPosts(): Post[] {
 
     const slug = cleanString(data.slug) || filename.replace(/\.md$/, "");
 
-    return {
+    const post = {
       ...data,
       content,
       slug,
@@ -123,7 +139,12 @@ export function getAllPosts(): Post[] {
       year: cleanString(data.year),
       length: cleanString(data.length),
       genres: cleanGenres(data.genres),
+      // Also accepts "true" in quotes, so a typed draft isn't published
+      draft: String(data.draft).trim().toLowerCase() === "true",
     } as Post;
+
+    warnIfBadDate(post, filename);
+    return post;
   });
 
   return posts.filter(isPublished).sort(

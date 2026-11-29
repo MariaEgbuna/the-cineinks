@@ -1,4 +1,5 @@
 import PostListing from "../../components/PostListing";
+import ReviewFilters from "../../components/ReviewFilters";
 import { getReviewPosts } from "../../utils/reviews";
 import { pageAlternates } from "../../utils/seo";
 import type { Metadata } from "next";
@@ -19,6 +20,7 @@ export default function ReviewsPage() {
       pageNumber={1}
       basePath="/reviews"
       emptyMessage="No reviews yet."
+      toolbar={<ReviewFilters />}
     />
   );
 }

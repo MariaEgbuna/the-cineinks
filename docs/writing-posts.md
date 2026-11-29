@@ -46,7 +46,7 @@ featured: false
 
 | Field | What it does | If it's left out of a file |
 |---|---|---|
-| `date` | Sets the publish date and post order | **Always include it.** There's no default, and the build can fail |
+| `date` | Sets the publish date and post order | **Always include it.** Without a readable date, the post is hidden on the live site |
 | `title` | Names the post | Uses the slug |
 | `slug` | Sets the address: `/posts/your-slug` | Uses the file name |
 | `category` | Sets the displayed category | Left empty |
@@ -57,6 +57,7 @@ featured: false
 | `verdict` | A short line on the rating card | No verdict |
 | `year`, `length`, `genres` | Details shown in the banner | Skipped |
 | `featured` | Makes the post eligible to lead the home page | Not featured |
+| `draft` | Set to `true` to keep the post off the live site | Not a draft |
 
 The defaults are a safety net. For a published post, I still fill in the title, slug, category, labels and excerpt. The CMS also requires these, along with the date and body.
 
@@ -67,6 +68,7 @@ The defaults are a safety net. For a published post, I still fill in the title, 
 - **Text with colons or quotes:** wrap values containing colons in quotes. If the text includes double quotes, escape them or use single quotes around the value. Check apostrophes if you use single quotes.
 - **Dates:** include the time zone. Listing dates use UTC, so a post just after midnight at `+01:00` shows the previous day there.
 - **Genres:** use comma-separated text. The site also reads lists in older posts.
+- **Bad dates:** if a date is missing or unreadable, the build or server log names the file. The message can appear more than once. Drafts aren't checked
 - **Featured posts:** if more than one is featured, the newest one leads the home page.
 
 ## Categories and labels
@@ -118,14 +120,28 @@ A normal link inside a sentence stays a normal link. A link in its own paragraph
 
 The slugs must belong to existing posts. A pair needs one Prev link and one Next link. When Prev or Next links are the last paragraph, they appear after the rating card on scored posts.
 
-## Before publishing
+Don't link from a live post to a draft or scheduled one. The link leads to a "not found" page, and Previous and Next cards may show as plain links until it's live.
 
-> **There's no scheduling or draft field.** A future date doesn't hide a post. Once it's included in a live deployment, it's public.
+## Scheduling and drafts
+
+**To schedule a post,** give it a future date and time, such as `date: "2026-12-05T09:00:00+01:00"` for 9am Lagos time. Then commit it, or publish it in the CMS. It goes live without another deployment.
+
+Pages refresh at most every 5 minutes, when someone visits. The first visit after that still gets the old page while a new one is prepared, so open the page, wait a few seconds and reload. With no visitors, the page waits. Each page refreshes separately.
+
+**To keep a draft,** add `draft: true`, or turn on **Draft** in the CMS. It stays hidden whatever its date. To publish it, set `draft: false` and check the date, then commit or publish again. The post appears once that change is deployed and its date has arrived.
+
+Drafts and scheduled posts show when you run `npm run dev`, but not on the live site or Vercel previews.
+
+> **Hidden isn't private.** The repository is public, so anyone can read a committed draft or scheduled post on GitHub. That includes posts saved to `master` through the CMS. Images in `public/` may also be reachable by direct link once deployed.
+
+## Before publishing
 
 1. Run `npm run dev` and read through the post.
 2. Check the images, links and phone layout.
 3. Run `npm run lint` and `npm run build`.
 4. Commit and push.
+
+Because `npm run dev` shows drafts and future posts, check the `date` and `draft` fields before you push.
 
 These steps are for posts written locally. In the CMS, check everything before you publish.
 

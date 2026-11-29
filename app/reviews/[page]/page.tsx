@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import PostListing from "../../../components/PostListing";
+import ReviewFilters from "../../../components/ReviewFilters";
 import { getReviewPosts } from "../../../utils/reviews";
 import {
   getTotalPages,
@@ -43,6 +44,7 @@ export default async function ReviewsPaginatedPage({ params }: PageProps) {
       pageNumber={pageNumber}
       basePath="/reviews"
       emptyMessage="No reviews yet."
+      toolbar={<ReviewFilters />}
     />
   );
 }

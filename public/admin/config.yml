@@ -32,5 +32,6 @@ collections:
       - { label: "Year", name: "year", widget: "string", required: false, hint: "Shown in the banner. For example 2025, or 2018 – 2024 for a series. Optional." }
       - { label: "Length", name: "length", widget: "string", required: false, hint: "Shown in the banner. For example 2h 14m, or 8 seasons, 64 episodes. Optional." }
       - { label: "Genres", name: "genres", widget: "string", required: false, hint: "Shown in the banner after the length. For example Horror, Comedy. Optional." }
+      - { label: "Draft", name: "draft", widget: "boolean", required: false, default: false, hint: "Keeps the post off the live site, whatever its date. The file is still visible on GitHub." }
       - { label: "Featured", name: "featured", widget: "boolean", required: false, default: false }
       - { label: "Body", name: "body", widget: "markdown" }
