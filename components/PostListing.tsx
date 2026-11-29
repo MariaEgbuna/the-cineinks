@@ -14,7 +14,7 @@ type ListingHeaderProps = {
 
 export function ListingHeader({ label, title, children }: ListingHeaderProps) {
   return (
-    <section className="bg-linear-to-b from-accent/10 to-transparent py-6 md:py-8">
+    <section className="bg-linear-to-b from-accent/10 to-transparent pt-5 pb-3 md:py-8">
       <div className="max-w-[1600px] mx-auto px-5">
         <p className="mb-1 font-mono text-xs font-medium uppercase tracking-wide text-accent">
           {label}
@@ -84,7 +84,7 @@ export default function PostListing({
         {toolbar}
       </ListingHeader>
 
-      <section className="bg-page py-6 md:py-10">
+      <section className="bg-page pt-3 pb-6 md:py-10">
         <div className="max-w-[1600px] mx-auto px-5">
           {posts.length === 0 ? (
             <p className="text-main/60">{emptyMessage}</p>

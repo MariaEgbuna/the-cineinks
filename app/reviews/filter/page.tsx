@@ -4,9 +4,11 @@ import { ListingHeader, PostGrid } from "../../../components/PostListing";
 import {
   getReviewPosts,
   filterAndSortReviews,
+} from "../../../utils/reviews";
+import {
   parseReviewType,
   parseReviewSort,
-} from "../../../utils/reviews";
+} from "../../../utils/reviewFilters";
 import { POSTS_PER_PAGE, getTotalPages } from "../../../utils/pagination";
 import { pageAlternates } from "../../../utils/seo";
 import type { Metadata } from "next";
@@ -57,7 +59,7 @@ export default async function FilteredReviewsPage({ searchParams }: PageProps) {
         <ReviewFilters type={type} sort={sort} />
       </ListingHeader>
 
-      <section className="bg-page py-6 md:py-10">
+      <section className="bg-page pt-3 pb-6 md:py-10">
         <div className="max-w-[1600px] mx-auto px-5">
           {results.length === 0 ? (
             <p className="text-main/60">No reviews of this type yet.</p>
