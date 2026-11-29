@@ -3,6 +3,8 @@ import { SITE_URL } from "../../utils/site";
 
 const FEED_LIMIT = 15;
 
+export const revalidate = 300;
+
 function escapeXml(value: string): string {
   return value
     .replace(/&/g, "&amp;")

@@ -88,6 +88,14 @@ function cleanGenres(value: unknown): string {
   return cleanString(value);
 }
 
+// A post is live once its date and time have arrived. Future posts stay
+// hidden on the live site, but still show while you run "npm run dev".
+// A missing or unreadable date counts as not live.
+function isPublished(post: Post): boolean {
+  if (process.env.NODE_ENV === "development") return true;
+  return new Date(post.date).getTime() <= Date.now();
+}
+
 export function getAllPosts(): Post[] {
   const filenames = readdirSync(POSTS_DIR).filter((name) => name.endsWith(".md"));
 
@@ -118,7 +126,7 @@ export function getAllPosts(): Post[] {
     } as Post;
   });
 
-  return posts.sort(
+  return posts.filter(isPublished).sort(
     (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()
   );
 }

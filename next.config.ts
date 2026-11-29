@@ -4,6 +4,9 @@ const devOrigin = process.env.DEV_ORIGIN;
 
 const nextConfig: NextConfig = {
   ...(devOrigin ? { allowedDevOrigins: [devOrigin] } : {}),
+  outputFileTracingIncludes: {
+    "/**": ["./content/posts/**/*"],
+  },
   async redirects() {
     return [
       {

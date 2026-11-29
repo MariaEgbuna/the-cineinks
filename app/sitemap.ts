@@ -6,6 +6,8 @@ import { getCategoryTotalPages, getPostsForCategory } from "../utils/categoryPos
 import { getReviewPosts } from "../utils/reviews";
 import { POSTS_PER_PAGE } from "../utils/pagination";
 
+export const revalidate = 300;
+
 // The date of the newest post in a list, or undefined if the list is empty.
 function newestDate(posts: { date: string }[]): Date | undefined {
   const times = posts

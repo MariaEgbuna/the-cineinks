@@ -1,6 +1,5 @@
 import type { ComponentPropsWithoutRef } from "react";
 import type { ExtraProps } from "react-markdown";
-import PostButton from "./PostButton";
 import PostNav from "./PostNav";
 import { resolveNavLinks } from "../utils/postLinks";
 import type { RawLink } from "../utils/postLinks";
@@ -48,10 +47,6 @@ export default function MarkdownParagraph({ node, children, ...props }: Markdown
   // Every other paragraph stays as it was
   if (!navLinks) return <p {...props}>{children}</p>;
 
-  const [first] = navLinks;
-  if (navLinks.length === 1 && first.direction === "other") {
-    return <PostButton post={first.post} text={first.text} />;
-  }
-
+  // Changed: every post link on its own line now uses the fade design
   return <PostNav links={navLinks} />;
 }

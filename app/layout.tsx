@@ -31,6 +31,8 @@ const plexMono = IBM_Plex_Mono({
   display: "swap",
 });
 
+export const revalidate = 300;
+
 const SITE_DESCRIPTION =
   "Honest reviews and takes on movies, series, anime, and K-dramas. No fancy film degrees here, just what I'm watching or have watched.";
 
