@@ -1,7 +1,7 @@
 ---
 title: "Drishyam: The Conclusion Recap: A Grave Holds the Answer"
 slug: "recap-drishyam-2026"
-date: "2026-11-29T14:30:00.000+01:00"
+date: "2026-11-29T15:30:00.000+01:00"
 category: "Recap"
 labels: ["Recap"]
 excerpt: "A new investigator takes up the Salgaonkar case, and his search for the truth soon leads from a medical college to a grave in a local cemetery."
