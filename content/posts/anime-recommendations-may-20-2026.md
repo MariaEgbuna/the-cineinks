@@ -7,7 +7,7 @@ labels:
   - Anime
 score: null
 excerpt: "My top 10 anime, from Mob Psycho 100 to Odd Taxi, plus two honourable mentions. Each one comes with what could have been better, so no blind hype."
-coverImage: /images/posts/anime-recommendations-may-20-2026/cover.jpg
+coverImage: /images/posts/anime-recommendations-may-20-2026/cover-image.jpg
 ---
 
 Ask me what to watch and I'll start with these ten shows, then spend ten more minutes explaining why they all belong on the list. So I wrote it down.
