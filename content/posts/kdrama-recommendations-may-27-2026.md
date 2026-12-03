@@ -7,7 +7,7 @@ labels:
   - KDrama
 score: null
 excerpt: "Nine K-dramas that sit just below the mainstream, from a brain-breaking Kim Young-Kwang thriller to the best superhero show in years. One exception."
-coverImage: /images/posts/kdrama-recommendations-may-27-2026/moving.jpg
+coverImage: /images/posts/kdrama-recommendations-may-27-2026/cover-image.jpg
 ---
 
 These are the k-dramas that stuck with me, mostly from the tier just below the mainstream conversation: a thriller that broke my brain, a black comedy nobody talks about, and a superhero show that beat everything Hollywood gave me in years. They're not ranked, and there's one deliberate exception that everyone has already heard of. I'll explain why it's here when we get to it.
