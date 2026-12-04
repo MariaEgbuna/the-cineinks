@@ -12,7 +12,7 @@ coverImage: "/images/posts/recap-blue-eye-samurai-s1/cover-image.jpg"
 
 *This post contains spoilers for Season 1 of Netflix's Blue Eye Samurai.*
 
-*Content note: This recap mentions graphic violence, torture, drug addiction, sex work, and the killing of a young woman.*
+*Content note: This recap mentions graphic violence, torture, and the killing of a young woman.*
 
 ### The Quick Version (TL;DR)
 

@@ -12,7 +12,7 @@ coverImage: "/images/posts/mobland-s1-recap/cover-image.jpg"
 
 *This post contains spoilers for Season 1 of Paramount+'s MobLand.*
 
-*Content note: This recap mentions sexual abuse, including abuse in prison and within a family, and graphic violence.*
+*Content note: This recap mentions sexual abuse and graphic violence.*
 
 ### The Quick Version (TL;DR)
 
