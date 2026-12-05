@@ -4,7 +4,7 @@ slug: "review-the-manipulated"
 date: "2026-11-27T23:45:00.000+01:00"
 category: "Review"
 labels: ["KDrama"]
-score: 4.7
+score: 6.5
 verdict: "This show promises you revenge. Don't hold your breath waiting for it."
 excerpt: "The Manipulated opens strong, then loses itself to wild car chases, plot holes, a one-note villain and a rushed ending that shortchanges the revenge it set up."
 coverImage: "/images/posts/review-the-manipulated/cover-image.jpg"
