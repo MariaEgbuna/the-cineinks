@@ -10,9 +10,9 @@ coverImage: "/images/posts/recap-mobland-season-2/cover-image.jpg"
 
 Season 2 of *MobLand* opens with the Harrigan crime family already split, as Kevin goes behind his father Conrad's back to buy a heroin shipment. Over 10 episodes, family fixer Harry Da Souza fights to hold them together against Kat McAllister, the US Ambassador who wants a share of their London empire.
 
-*This post contains spoilers for Season 2 of Paramount+'s MobLand*.
+[Read the Season 2 Review](/posts/review-mobland-season-2)
 
-Content note: This recap mentions graphic violence, torture and suicide.
+*This post contains spoilers for Season 2 of Paramount+'s MobLand*.
 
 ### The Quick Version (TL;DR)
 
@@ -82,3 +82,5 @@ Harry tells Conrad he'll be back in ten minutes, and Jan and Gina step outside f
 - **Kat:** Out as ambassador and promising that her family will hunt Harry.
 - **Seraphina:** She holds the diamonds and has Bella's backing for a rebuilt empire.
 - **Kevin & Bella:** Both alive, with their marriage in pieces.
+
+[← Prev: Season 1](/posts/mobland-s1-recap)

@@ -12,8 +12,6 @@ coverImage: "/images/posts/mobland-s1-recap/cover-image.jpg"
 
 *This post contains spoilers for Season 1 of Paramount+'s MobLand.*
 
-*Content note: This recap mentions sexual abuse and graphic violence.*
-
 ### The Quick Version (TL;DR)
 
 * **The Setup:** Conrad's grandson Eddie goes out with Tommy Stevenson, son of rival boss Richie Stevenson, and Tommy never comes home. Harry has to clean up the mess as Conrad pushes into the fentanyl business.
@@ -93,3 +91,5 @@ Kat then asks Harry to help her take down the Harrigans. He refuses, even when s
 * **Kiko:** He dies in the safehouse fight.
 * **Richie & O'Hara:** Both are killed by Kevin and Harry's ambush.
 * **Alice:** Tattersall betrays her, and she is last seen being drugged and taken away.
+
+[Next: Season 2 →](/posts/recap-mobland-season-2)
