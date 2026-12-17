@@ -7,6 +7,10 @@ const nextConfig: NextConfig = {
   outputFileTracingIncludes: {
     "/**": ["./content/posts/**/*"],
   },
+  images: {
+    // Keep resized images for 31 days, so they are not remade every 4 hours
+    minimumCacheTTL: 2678400,
+  },
   async redirects() {
     return [
       {
