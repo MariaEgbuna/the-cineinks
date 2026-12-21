@@ -10,6 +10,9 @@ const nextConfig: NextConfig = {
   images: {
     // Keep resized images for 31 days, so they are not remade every 4 hours
     minimumCacheTTL: 2678400,
+    // Fewer widths means fewer resized copies of each image (7 instead of 15)
+    deviceSizes: [640, 828, 1200, 1920],
+    imageSizes: [96, 256, 384],
   },
   async redirects() {
     return [
